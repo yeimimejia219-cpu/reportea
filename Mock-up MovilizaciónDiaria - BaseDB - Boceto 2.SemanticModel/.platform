@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Mock-up MovilizaciónDiaria - BaseDB - Boceto 2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f00fed63-2539-4972-923a-9fa9b7addf41"
+  }
+}

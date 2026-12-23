@@ -1,0 +1,32 @@
+table Dim_Producto
+	lineageTag: 70bee96e-fd48-4915-94d5-ea42f7b199ce
+
+	column Nombre_producto
+		lineageTag: 5b5b031b-f5df-476a-986a-161f5c8e1b2a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Nombre_producto]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Producto
+		lineageTag: 529fcba5-7612-4804-9c59-720b365e47eb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: t_movilizaciondetalladadiaria[Producto]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Producto = calculated
+		mode: import
+		source =
+				
+				SUMMARIZE(
+				    t_movilizaciondetalladadiaria,
+				    t_movilizaciondetalladadiaria[Producto],
+				    "Nombre_producto",
+				    MAX(t_movilizaciondetalladadiaria[Nombre_producto])
+				)
+
+	annotation PBI_Id = c963defaae9847c3b2c8931b6ffd2f2d
+

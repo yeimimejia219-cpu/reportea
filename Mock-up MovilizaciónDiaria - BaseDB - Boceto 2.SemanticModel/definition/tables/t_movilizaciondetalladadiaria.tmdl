@@ -1,0 +1,452 @@
+table t_movilizaciondetalladadiaria
+	lineageTag: a610cc21-22ce-4712-abc5-fd9278c5a844
+
+	column FECHA
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 1fb9c429-35ca-44bd-835d-2154fd71e5cc
+		summarizeBy: none
+		sourceColumn: FECHA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ANIO
+		dataType: int64
+		formatString: 0
+		lineageTag: 335e27d7-2672-4f8c-939d-dd2df12f9e32
+		summarizeBy: sum
+		sourceColumn: ANIO
+
+		annotation SummarizationSetBy = Automatic
+
+	column MESES
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f595f6c-8ab5-40c2-bea0-8b644bd11dc8
+		summarizeBy: sum
+		sourceColumn: MESES
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIAS
+		dataType: int64
+		formatString: 0
+		lineageTag: e27a09fa-2c3a-4235-bc38-46f60960e434
+		summarizeBy: sum
+		sourceColumn: DIAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column ANIO_MES
+		dataType: int64
+		formatString: 0
+		lineageTag: 755f3317-1e5f-43a2-a16c-2d61f4804599
+		summarizeBy: sum
+		sourceColumn: ANIO_MES
+
+		annotation SummarizationSetBy = Automatic
+
+	column ANIO_MES_DIA
+		dataType: int64
+		formatString: 0
+		lineageTag: dbd66f13-f486-46cf-a5a0-158d97844eac
+		summarizeBy: sum
+		sourceColumn: ANIO_MES_DIA
+
+		annotation SummarizationSetBy = Automatic
+
+	column MES_H
+		dataType: string
+		lineageTag: 37bd0bf0-c47d-4bf7-a578-cc3620b23a15
+		summarizeBy: none
+		sourceColumn: MES_H
+
+		annotation SummarizationSetBy = Automatic
+
+	column SK_TIEMPO
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 4167406e-2217-4e2e-935b-4ce0ef698c54
+		summarizeBy: none
+		sourceColumn: SK_TIEMPO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column VALOR_MOVILIZACION
+		dataType: double
+		lineageTag: 668d2088-8691-4357-b3fd-9528fbeddaa8
+		summarizeBy: sum
+		sourceColumn: VALOR_MOVILIZACION
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Garantia
+		dataType: int64
+		formatString: 0
+		lineageTag: d2197e11-0611-4b65-8690-e3ff2191d817
+		summarizeBy: sum
+		sourceColumn: Garantia
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fondo_Regional
+		dataType: string
+		lineageTag: 0e52b504-fe04-476b-97b9-5df8733a9044
+		summarizeBy: none
+		sourceColumn: Fondo_Regional
+
+		annotation SummarizationSetBy = Automatic
+
+	column Producto
+		dataType: string
+		lineageTag: e1cca7ca-9d84-4583-a72a-9d9af6fb73cd
+		summarizeBy: none
+		sourceColumn: Producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre_producto
+		dataType: string
+		lineageTag: c9d92e97-a615-4818-9143-1568d4bf6090
+		summarizeBy: none
+		sourceColumn: Nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sucursal
+		dataType: string
+		lineageTag: 68fd7439-ef46-40fa-8e28-0e6595d4bd8d
+		summarizeBy: none
+		sourceColumn: Sucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombresucursal
+		dataType: string
+		lineageTag: f7f8a659-e09a-4fdc-b51e-8fe642c65a06
+		summarizeBy: none
+		sourceColumn: nombresucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombredptosucursal
+		dataType: string
+		lineageTag: becc807e-bbc6-43c6-88cb-f40ef4831966
+		summarizeBy: none
+		sourceColumn: nombredptosucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombremunicipiosucursal
+		dataType: string
+		lineageTag: 0e95829e-5165-40fd-8b66-6011b62395ba
+		summarizeBy: none
+		sourceColumn: nombremunicipiosucursal
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombredptogtia
+		dataType: string
+		lineageTag: 67a7b14c-7f5d-4127-9a7f-0d332a8bfb17
+		summarizeBy: none
+		sourceColumn: nombredptogtia
+
+		annotation SummarizationSetBy = Automatic
+
+	column textomunicipiogtia
+		dataType: string
+		lineageTag: d8733da5-bfd5-4082-887e-5be47a58cd63
+		summarizeBy: none
+		sourceColumn: textomunicipiogtia
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombredeptocliente
+		dataType: string
+		lineageTag: 5a90c57a-e1c9-475d-a995-8f893ed524b1
+		summarizeBy: none
+		sourceColumn: nombredeptocliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombremunicipiocliente
+		dataType: string
+		lineageTag: 45a13196-ada5-4544-a8b5-1b66fefe277b
+		summarizeBy: none
+		sourceColumn: nombremunicipiocliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column interlocutor
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b39f6c4-1d10-4992-adf8-aca19664bad9
+		summarizeBy: sum
+		sourceColumn: interlocutor
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_intermediario
+		dataType: string
+		lineageTag: efb14100-8443-4cd4-bc42-6a79c42228ac
+		summarizeBy: none
+		sourceColumn: nombre_intermediario
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo_intermediario
+		dataType: string
+		lineageTag: 19c438fd-38f3-4a6d-8879-41ec9a8e377f
+		summarizeBy: none
+		sourceColumn: Tipo_intermediario
+
+		annotation SummarizationSetBy = Automatic
+
+	column estadogtia
+		dataType: string
+		lineageTag: b57af2d2-b70d-4792-8a4e-0b9e543a596a
+		summarizeBy: none
+		sourceColumn: estadogtia
+
+		annotation SummarizationSetBy = Automatic
+
+	column textoestado
+		dataType: string
+		lineageTag: 69a36d74-527e-4546-8e44-09f262d872c2
+		summarizeBy: none
+		sourceColumn: textoestado
+
+		annotation SummarizationSetBy = Automatic
+
+	column sector
+		dataType: string
+		lineageTag: e2e554d2-b462-45ed-a662-817fa511e7c6
+		summarizeBy: none
+		sourceColumn: sector
+
+		annotation SummarizationSetBy = Automatic
+
+	column Macrosector
+		dataType: string
+		lineageTag: d0cd2337-fdf0-4ea3-8e8c-b0ea7f2c9fc8
+		summarizeBy: none
+		sourceColumn: Macrosector
+
+		annotation SummarizationSetBy = Automatic
+
+	column ciiucliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 75e83646-44e5-41ff-b0e1-aa82cbed50a3
+		summarizeBy: sum
+		sourceColumn: ciiucliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column zz_ciiu
+		dataType: int64
+		formatString: 0
+		lineageTag: 233a4ab5-2f79-411f-96a6-0e726d8292ca
+		summarizeBy: sum
+		sourceColumn: zz_ciiu
+
+		annotation SummarizationSetBy = Automatic
+
+	column zz_ciiu2
+		dataType: int64
+		formatString: 0
+		lineageTag: 93633d62-48e8-41c7-af90-b664a6d19543
+		summarizeBy: sum
+		sourceColumn: zz_ciiu2
+
+		annotation SummarizationSetBy = Automatic
+
+	column linea
+		dataType: string
+		lineageTag: 11e0d76b-e353-4927-a4cd-9dbfe80e45b2
+		summarizeBy: none
+		sourceColumn: linea
+
+		annotation SummarizationSetBy = Automatic
+
+	column cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fcfcc5d-1d30-4ab8-ac17-70776928bcce
+		summarizeBy: none
+		sourceColumn: cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo_identificacion
+		dataType: string
+		lineageTag: e2a92436-5d44-441b-b099-27421aeffcdc
+		summarizeBy: none
+		sourceColumn: Tipo_identificacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombrecliente
+		dataType: string
+		lineageTag: acf66285-52d9-47ba-b2c2-e4e6528359e2
+		summarizeBy: none
+		sourceColumn: nombrecliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column destino
+		dataType: string
+		lineageTag: 6b6faa86-6053-4e99-9e83-bf175d7d0586
+		summarizeBy: none
+		sourceColumn: destino
+
+		annotation SummarizationSetBy = Automatic
+
+	column plazoobligacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 95048820-48e0-4cc3-8f5b-cf063b781160
+		summarizeBy: sum
+		sourceColumn: plazoobligacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column periodicidadtasa
+		dataType: string
+		lineageTag: 0a69d02c-49a5-4473-8456-afb1896ea90e
+		summarizeBy: none
+		sourceColumn: periodicidadtasa
+
+		annotation SummarizationSetBy = Automatic
+
+	column moneda
+		dataType: string
+		lineageTag: d571b0c1-28d4-4d85-a45e-8a49fa95a3e2
+		summarizeBy: none
+		sourceColumn: moneda
+
+		annotation SummarizationSetBy = Automatic
+
+	column porcentaje_cobertura
+		dataType: double
+		lineageTag: 63061e00-6b89-4aa3-8bdc-8a8f1de2dd5a
+		summarizeBy: sum
+		sourceColumn: porcentaje_cobertura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column programa
+		dataType: string
+		lineageTag: ebd89e6d-a890-4bf3-a46b-6a5df8a5dc07
+		summarizeBy: none
+		sourceColumn: programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column lineas_unidos1
+		dataType: int64
+		formatString: 0
+		lineageTag: 3254337a-8924-45b6-8758-ca88e2cff929
+		summarizeBy: sum
+		sourceColumn: lineas_unidos1
+
+		annotation SummarizationSetBy = Automatic
+
+	column vig_sfc
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d652808-dd67-431a-9dba-b403f3e49e01
+		summarizeBy: sum
+		sourceColumn: vig_sfc
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo_cartera
+		dataType: string
+		lineageTag: a07204d8-99db-4838-a2fb-25107ea86db5
+		summarizeBy: none
+		sourceColumn: Tipo_cartera
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tamaño_nuevo
+		dataType: string
+		lineageTag: 2c1dbb17-9e2e-4d4c-8591-581468a8597b
+		summarizeBy: none
+		sourceColumn: Tamaño_nuevo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tamaño
+		dataType: string
+		lineageTag: c573783e-6500-41d0-9e99-a1d30018d702
+		summarizeBy: none
+		sourceColumn: Tamaño
+
+		annotation SummarizationSetBy = Automatic
+
+	column Plazo
+		dataType: string
+		lineageTag: 8cd7a3bc-9645-4316-9644-615a5299f6db
+		summarizeBy: none
+		sourceColumn: Plazo
+
+		annotation SummarizationSetBy = Automatic
+
+	column naranja
+		dataType: int64
+		formatString: 0
+		lineageTag: 6edc9d06-d9a1-45ef-ba86-aa2d38ec5793
+		summarizeBy: sum
+		sourceColumn: naranja
+
+		annotation SummarizationSetBy = Automatic
+
+	column municipiogtia
+		dataType: string
+		lineageTag: 5bfcaabf-b37e-47b6-82af-307aefe1c29b
+		summarizeBy: none
+		sourceColumn: municipiogtia
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUENTA_CLIENTE
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f111626-0ac7-4490-a268-1e6c48e4db2b
+		summarizeBy: sum
+		sourceColumn: CUENTA_CLIENTE
+
+		annotation SummarizationSetBy = Automatic
+
+	column AGRUPACION
+		dataType: string
+		lineageTag: f91a776d-eee4-47e6-b990-d34a5288a716
+		summarizeBy: none
+		sourceColumn: AGRUPACION
+
+		annotation SummarizationSetBy = Automatic
+
+	partition t_movilizaciondetalladadiaria = m
+		mode: import
+		source =
+				let
+				  Origen = Databricks.Catalogs("adb-2206427793295336.16.azuredatabricks.net", "/sql/1.0/warehouses/1342cd2aa2b282b6", [Catalog = null, Database = null, QueryTags = null, EnableAutomaticProxyDiscovery = "enabled", Implementation = "2.0", Protocol = null]),
+				  #"Navegación 1" = Origen{[Name = "silver_dev", Kind = "Database"]}[Data],
+				  #"Navegación 2" = #"Navegación 1"{[Name = "co", Kind = "Schema"]}[Data],
+				  #"Navegación 3" = #"Navegación 2"{[Name = "t_movilizaciondetalladadiaria", Kind = "Table"]}[Data],
+				  #"Tipo de columna cambiado con configuración regional" = Table.TransformColumnTypes(#"Navegación 3", {{"SK_TIEMPO", type date}}, "es-CO"),
+				  #"Valor reemplazado" = Table.ReplaceValue(#"Tipo de columna cambiado con configuración regional", "SAN VICENTE DEL CAGUÁN", "SAN VICENTE DEL CAGUAN", Replacer.ReplaceText, {"nombresucursal"})
+				in
+				  #"Valor reemplazado"
+
+	annotation PBI_ResultType = Table
+

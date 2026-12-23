@@ -1,0 +1,13 @@
+DEFINE
+	VAR __DS0FilterTable = 
+		TREATAS({"AMAZONAS"}, 't_movilizaciondetalladadiaria'[nombredptogtia])
+
+	VAR __DS0FilterTable2 = 
+		TREATAS({"La Pedrera"}, 't_movilizaciondetalladadiaria'[municipiogtia])
+
+EVALUATE
+	SUMMARIZECOLUMNS(
+		__DS0FilterTable,
+		__DS0FilterTable2,
+		"Filtros_aplicados", IGNORE('Medidas'[Filtros aplicados])
+	)

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d81b9ac499d5b6483114",
+  "position": {
+    "x": 383.99999999999994,
+    "y": 32,
+    "z": 20000,
+    "height": 70.537634408602145,
+    "width": 633.33333333333337,
+    "tabOrder": 20000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "INFORMACIÓN DETALLADA DE MOVILIZACIONES",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "14pt",
+                      "color": "#194578"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Subdirección de Arquitectura de Datos",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "textDecoration": "underline",
+                      "color": "#118dff"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

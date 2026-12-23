@@ -1,0 +1,12 @@
+relationship 779141f8-ced0-610d-0268-19f774b3714c
+	fromColumn: t_movilizaciondetalladadiaria.Producto
+	toColumn: Dim_Producto.Producto
+
+relationship 91083759-9a43-c60c-bbba-08446dfd982c
+	fromColumn: t_movilizaciondetalladadiaria.cliente
+	toColumn: Dim_Cliente.cliente
+
+relationship df14a1fa-fdd5-4f96-5904-274fc469a4d0
+	fromColumn: t_movilizaciondetalladadiaria.SK_TIEMPO
+	toColumn: Calendario.Date
+

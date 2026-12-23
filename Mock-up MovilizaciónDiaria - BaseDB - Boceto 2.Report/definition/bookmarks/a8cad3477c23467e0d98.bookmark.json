@@ -1,0 +1,990 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "Filtros_Cerrados_Inter",
+  "name": "a8cad3477c23467e0d98",
+  "options": {
+    "targetVisualNames": [],
+    "suppressData": true,
+    "preserveNewVisualVisibility": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "3d9eb27109f296432c0e",
+    "sections": {
+      "3d9eb27109f296432c0e": {
+        "visualContainers": {
+          "1378bd66398e522d3485": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "dd79a8a15f956ca93fb2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tipo_intermediario"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ceb9cdaba851dd29e949",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "Cantidad Beneficiarios"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "90b32cd861fc7b4d19a2",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "Cantidad Garantias"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9496891dd8f221dd6d74",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "Valor Movilización"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredBarChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tipo_intermediario"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tipo_intermediario"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "174151ee895c9603039b": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "20e2ea773fef8663210e": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "68d7d102a6d0d1711ec0": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "9367f1e8fda481c7ef77": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "94ea339d0ec606a53b72",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Calendario"
+                        }
+                      },
+                      "Property": "Mes"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3521ab791b29a9b2825f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombre_intermediario"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4db3ccc27035c9bd463c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "Movilizacion"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "pivotTable",
+              "objects": {},
+              "activeProjections": {
+                "Columns": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Calendario"
+                        }
+                      },
+                      "Property": "Mes"
+                    }
+                  }
+                ],
+                "Rows": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombre_intermediario"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "dc740f642f9f4c7f13d6": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "e87afcae8b43bed52312": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "fd31a7e17577079ebbcc": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "65afba281eb224a9e0c6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombre_intermediario"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6af43710423d9495cdd4",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "Cantidad Beneficiarios"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f6484a1fef9875b77573",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "Cantidad Garantias"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "fc02a203b0e4ab0fb050",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Medidas"
+                        }
+                      },
+                      "Property": "Valor Movilización"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredBarChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombre_intermediario"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombre_intermediario"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "588bd3559fdaaf791bbd": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "f90d91651e3c3c7c0ec8": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "13bf44fbcc0352fdb56c": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "0bb6225a8922f14316cf": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "d0d5c9fdb7b213b6e7b7": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "e1352d8a13ec664d9e61": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "639b9b04b5542758fa6f": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "bf4b836409ba3fd75ef0": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "dc7d19ca0589626f1432": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "044b89537ab56bb3c27c": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "f82719bca154cacd062f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Calendario"
+                        }
+                      },
+                      "Property": "Mes"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Calendario"
+                        }
+                      },
+                      "Property": "Mes"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "aff37ace2b6b037d19d6": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "288c93f3437af24b8e4e": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e55ddf5b32107aa3d1d2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "programa"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "programa"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "68774d4c74427eb966d0": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "8bf8d3e02ee34106a01d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombredptogtia"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombredptogtia"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "e0574a49d9014cbd5f0f": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "59df6e1d34426e4ff38b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Fondo_Regional"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Fondo_Regional"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "4f70f4b92c1454a66728": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9641d06cc355f77b1afa",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombresucursal"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "nombresucursal"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "6d484092e0bafacd7b00": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "8224960df1ae1304eaca",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Plazo"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Plazo"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "5d9493c2bd58e6f45d43": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "90fbdecd806e0aaa91b0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Sucursal"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Sucursal"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "f2c016ab2abee093dfee": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "0f2377c7069868741830",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tamaño"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tamaño"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "91a6d27fe8b22a490307": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e6786b0d0ed96bd5964b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tipo_intermediario"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tipo_intermediario"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "fac79e34f74bc9396908": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "ce7bba0eec35be73bb2b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tipo_cartera"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "Tipo_cartera"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "076f4d3eb36f4c31c25b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "dd75b4fe11be89f9cefe",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "linea"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "linea"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "6686f787cf081e773837": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "63d4e2229a687983f574",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Producto"
+                        }
+                      },
+                      "Property": "Producto"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Producto"
+                        }
+                      },
+                      "Property": "Producto"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "b25699f8d9098f672d79": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "c086a07ff99da9b7cd31",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "municipiogtia"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "municipiogtia"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "23f720ad39483aa9a3ef": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "00c0f5f733c73da8d6fa",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "sector"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "t_movilizaciondetalladadiaria"
+                        }
+                      },
+                      "Property": "sector"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "7fe06735aea38d1b9b55": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "2552c2ff505845bc271d": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "06c6521ba2841b9db246": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "dd7398e08cd8eb416648": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "4418cd96f68fcd393225": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "dbaedd9fcc3829935412": {
+            "isHidden": true
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU11",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "packedBubble563FBEFA65CC43A48496B6BB533D9890",
+    "PackedBubbleChart",
+    "bubbleChartEEDCDFA388784AEEAB47972BC1626196",
+    "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "htmlContent443BE3AD55E043BF878BED274D3A6865"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU11",
+          "path": "BaseThemes/Fluent2-CY26SU11.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "_cono_de_formulario_y_bol_graf18966486774868718.png",
+          "path": "_cono_de_formulario_y_bol_graf18966486774868718.png",
+          "type": "Image"
+        },
+        {
+          "name": "_cono_de_formulario_y_bol_graf7088915321097163.png",
+          "path": "_cono_de_formulario_y_bol_graf7088915321097163.png",
+          "type": "Image"
+        },
+        {
+          "name": "_cono_de_formulario_y_bol_graf7426249227100209.png",
+          "path": "_cono_de_formulario_y_bol_graf7426249227100209.png",
+          "type": "Image"
+        },
+        {
+          "name": "_cono_de_formulario_y_bol_graf8559025063269697.png",
+          "path": "_cono_de_formulario_y_bol_graf8559025063269697.png",
+          "type": "Image"
+        },
+        {
+          "name": "_cono_de_formulario_y_bol_graf9084769351882407.png",
+          "path": "_cono_de_formulario_y_bol_graf9084769351882407.png",
+          "type": "Image"
+        },
+        {
+          "name": "_cono_de_reloj_azul_con_acento24958509554287578.png",
+          "path": "_cono_de_reloj_azul_con_acento24958509554287578.png",
+          "type": "Image"
+        },
+        {
+          "name": "_cono_de_reloj_azul_con_acento7871963845246368.png",
+          "path": "_cono_de_reloj_azul_con_acento7871963845246368.png",
+          "type": "Image"
+        },
+        {
+          "name": "_cono_de_reloj_azul_con_acento8166422219521438.png",
+          "path": "_cono_de_reloj_azul_con_acento8166422219521438.png",
+          "type": "Image"
+        },
+        {
+          "name": "Captura_de_pantalla_2026-11-257203730281929193.png",
+          "path": "Captura_de_pantalla_2026-11-257203730281929193.png",
+          "type": "Image"
+        },
+        {
+          "name": "Captura_de_pantalla_2026-11-293775721522678541.png",
+          "path": "Captura_de_pantalla_2026-11-293775721522678541.png",
+          "type": "Image"
+        },
+        {
+          "name": "casita_FNG04962601273807121.png",
+          "path": "casita_FNG04962601273807121.png",
+          "type": "Image"
+        },
+        {
+          "name": "casita_FNG702949577922732.png",
+          "path": "casita_FNG702949577922732.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer_(2)1923704094322901.png",
+          "path": "Designer_(2)1923704094322901.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer_(2)32731327229119755.png",
+          "path": "Designer_(2)32731327229119755.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer_(2)4262987139261297.png",
+          "path": "Designer_(2)4262987139261297.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer_(2)6714544350745962.png",
+          "path": "Designer_(2)6714544350745962.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer_(3)9534240144957884.png",
+          "path": "Designer_(3)9534240144957884.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer_(5)34686779188584616.png",
+          "path": "Designer_(5)34686779188584616.png",
+          "type": "Image"
+        },
+        {
+          "name": "FNG_fondo_nitido_1130x7209739910847135607.png",
+          "path": "FNG_fondo_nitido_1130x7209739910847135607.png",
+          "type": "Image"
+        },
+        {
+          "name": "FNG_LOGO6449200982173964.png",
+          "path": "FNG_LOGO6449200982173964.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Atributos_de_Cartera_Azu4615212855706877.png",
+          "path": "Icono_Atributos_de_Cartera_Azu4615212855706877.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Atributos_de_Cartera_Azu5667298118979238.png",
+          "path": "Icono_Atributos_de_Cartera_Azu5667298118979238.png",
+          "type": "Image"
+        },
+        {
+          "name": "icono_calendario_reloj_fondo_t1455578939993869.png",
+          "path": "icono_calendario_reloj_fondo_t1455578939993869.png",
+          "type": "Image"
+        },
+        {
+          "name": "icono_calendario_reloj_fondo_t6173454314427012.png",
+          "path": "icono_calendario_reloj_fondo_t6173454314427012.png",
+          "type": "Image"
+        },
+        {
+          "name": "icono_calendario_reloj_fondo_t8310950389226903.png",
+          "path": "icono_calendario_reloj_fondo_t8310950389226903.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Diario_Az06088657031801914.png",
+          "path": "Icono_Comportamiento_Diario_Az06088657031801914.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A045266680584775454.png",
+          "path": "Icono_Comportamiento_Mensual_A045266680584775454.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A3117942098157006.png",
+          "path": "Icono_Comportamiento_Mensual_A3117942098157006.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A6065212647053421.png",
+          "path": "Icono_Comportamiento_Mensual_A6065212647053421.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A6108003652237752.png",
+          "path": "Icono_Comportamiento_Mensual_A6108003652237752.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A6722204068771545.png",
+          "path": "Icono_Comportamiento_Mensual_A6722204068771545.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A7534283763349616.png",
+          "path": "Icono_Comportamiento_Mensual_A7534283763349616.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A8129819810663746.png",
+          "path": "Icono_Comportamiento_Mensual_A8129819810663746.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Comportamiento_Mensual_A9947362165034501.png",
+          "path": "Icono_Comportamiento_Mensual_A9947362165034501.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Departamento_Azul20005744746894727.png",
+          "path": "Icono_Departamento_Azul20005744746894727.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Departamento_Azul4799301325119011.png",
+          "path": "Icono_Departamento_Azul4799301325119011.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Departamento_Azul8092029300232991.png",
+          "path": "Icono_Departamento_Azul8092029300232991.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Departamento_Transparent8892617053489161.png",
+          "path": "Icono_Departamento_Transparent8892617053489161.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_filtro5660231244627612.png",
+          "path": "Icono_filtro5660231244627612.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Fondo_Regional_(PNG_tran08106650290694373.png",
+          "path": "Icono_Fondo_Regional_(PNG_tran08106650290694373.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Fondo_Regional_Azul8788566558353919.png",
+          "path": "Icono_Fondo_Regional_Azul8788566558353919.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Fondo_Regional_Azul8910947268769056.png",
+          "path": "Icono_Fondo_Regional_Azul8910947268769056.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Fondo_Regional_Azul89270086283286.png",
+          "path": "Icono_Fondo_Regional_Azul89270086283286.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Intermediario_(PNG_trans7069686383325092.png",
+          "path": "Icono_Intermediario_(PNG_trans7069686383325092.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Intermediario_Azul4838990936615364.png",
+          "path": "Icono_Intermediario_Azul4838990936615364.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Intermediario_Azul521663846369968.png",
+          "path": "Icono_Intermediario_Azul521663846369968.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Intermediario_Azul9592652628141324.png",
+          "path": "Icono_Intermediario_Azul9592652628141324.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Producto_Fondo_Azul2972694786542661.png",
+          "path": "Icono_Producto_Fondo_Azul2972694786542661.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Producto_Fondo_Azul37006100224234206.png",
+          "path": "Icono_Producto_Fondo_Azul37006100224234206.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Producto_Fondo_Azul8872576032168871.png",
+          "path": "Icono_Producto_Fondo_Azul8872576032168871.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Sector_Transparente_Fond29970412659657353.png",
+          "path": "Icono_Sector_Transparente_Fond29970412659657353.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Sector_Transparente_Fond42673221557998775.png",
+          "path": "Icono_Sector_Transparente_Fond42673221557998775.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Sector_Transparente_Fond6359994541127005.png",
+          "path": "Icono_Sector_Transparente_Fond6359994541127005.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Sucursal_(PNG_transparen8219350775755243.png",
+          "path": "Icono_Sucursal_(PNG_transparen8219350775755243.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Sucursal_Azul006224328939659296.png",
+          "path": "Icono_Sucursal_Azul006224328939659296.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Sucursal_Azul3631310094007637.png",
+          "path": "Icono_Sucursal_Azul3631310094007637.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icono_Sucursal_Azul6458788697943147.png",
+          "path": "Icono_Sucursal_Azul6458788697943147.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "filterPaneHiddenInEditMode": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}

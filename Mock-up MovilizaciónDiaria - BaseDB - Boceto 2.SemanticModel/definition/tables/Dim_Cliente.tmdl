@@ -1,0 +1,93 @@
+table Dim_Cliente
+	lineageTag: 8652b4ca-603f-4dba-ad16-a91ad7071d21
+
+	column cliente
+		formatString: 0
+		lineageTag: d0d6ede2-7701-4db5-b889-6c76e5c26bc4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: t_movilizaciondetalladadiaria[cliente]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo_identificacion
+		lineageTag: 05fa6ed5-a61b-46e5-b70a-d15d865125f3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Tipo_identificacion]
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombrecliente
+		lineageTag: 5673248d-de17-46d2-a97b-5966b349c2f4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nombrecliente]
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUENTA_CLIENTE
+		formatString: 0
+		lineageTag: 28348e06-b6c4-4d33-9169-6535daf4f57c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [CUENTA_CLIENTE]
+
+		annotation SummarizationSetBy = Automatic
+
+	column AGRUPACION
+		lineageTag: 31c93af7-73b5-4858-a69d-d786675269ed
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AGRUPACION]
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombredeptocliente
+		lineageTag: 86a3c13b-b163-4739-988b-a6029ac4b28b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nombredeptocliente]
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombremunicipiocliente
+		lineageTag: 4b9fb2d3-abf8-4d41-8e50-0923236d1bb2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nombremunicipiocliente]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Cliente = calculated
+		mode: import
+		source =
+				
+				SUMMARIZE(
+				    FILTER(
+				        t_movilizaciondetalladadiaria,
+				        NOT ISBLANK(t_movilizaciondetalladadiaria[cliente])
+				    ),
+				    t_movilizaciondetalladadiaria[cliente],
+				
+				    "Tipo_identificacion",
+				        MAX(t_movilizaciondetalladadiaria[Tipo_identificacion]),
+				
+				    "nombrecliente",
+				        MAX(t_movilizaciondetalladadiaria[nombrecliente]),
+				
+				    "CUENTA_CLIENTE",
+				        MAX(t_movilizaciondetalladadiaria[CUENTA_CLIENTE]),
+				
+				    "AGRUPACION",
+				        MAX(t_movilizaciondetalladadiaria[AGRUPACION]),
+				
+				    "nombredeptocliente",
+				        MAX(t_movilizaciondetalladadiaria[nombredeptocliente]),
+				
+				    "nombremunicipiocliente",
+				        MAX(t_movilizaciondetalladadiaria[nombremunicipiocliente])
+				)
+
+	annotation PBI_Id = c8b9394b0e244a3b81047d2c08392f5e
+

@@ -1,0 +1,387 @@
+table Medidas
+	lineageTag: 9427a17b-2266-4e87-b672-ba9fe0d063ba
+
+	/// Calcula el valor de movilización expresado en millones, dividiendo la medida [Valor Movilización] entre 1.000.000. El resultado responde a los filtros aplicados en el reporte.
+	measure Movilizacion = ```
+			
+			DIVIDE([Valor Movilización], 1000000)
+			
+			```
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Medidas de Movilización Diaria
+		lineageTag: 27ffa6fd-8617-4e03-aada-575087f71c27
+
+	/// Calcula el valor total de movilización mediante la suma de [VALOR_MOVILIZACION] de la tabla t_movilizaciondetalladadiaria. El resultado responde a los filtros aplicados en el reporte.
+	measure 'Valor Movilización' = SUM(t_movilizaciondetalladadiaria[VALOR_MOVILIZACION])
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Medidas de Movilización Diaria
+		lineageTag: b2300a19-de62-4453-aae4-e3209922d273
+
+	/// Genera un texto dinámico que indica la fecha de cierre del tablero, utilizando el día, mes y año de la fecha máxima de [Fecha] de la tabla t_movilizaciondetalladadiaria. El resultado se actualiza según los filtros aplicados en el reporte.
+	measure Fecha_Actual =
+			
+			"Tablero con datos al cierre "
+			    & DAY ( MAX ( t_movilizaciondetalladadiaria[Fecha] ) )
+			    & " de "
+			    & SWITCH (
+			        MONTH ( MAX ( t_movilizaciondetalladadiaria[Fecha] ) ),
+			        1, "enero",
+			        2, "febrero",
+			        3, "marzo",
+			        4, "abril",
+			        5, "mayo",
+			        6, "junio",
+			        7, "julio",
+			        8, "agosto",
+			        9, "septiembre",
+			        10, "octubre",
+			        11, "noviembre",
+			        12, "diciembre"
+			    )
+			    & " del año "
+			    & YEAR ( MAX ( t_movilizaciondetalladadiaria[Fecha] ) )
+		displayFolder: Textos dinámicos
+		lineageTag: c84ed88a-922a-4e8b-aa3d-1437dcd84324
+
+	/// Calcula el valor total de las garantías mediante la suma de [Garantia] de la tabla t_movilizaciondetalladadiaria. El resultado responde a los filtros aplicados en el reporte.
+	measure Garantia = SUM(t_movilizaciondetalladadiaria[Garantia])
+		formatString: 0
+		displayFolder: Medidas de Movilización Diaria
+		lineageTag: 8923b96a-f6de-4342-b33d-4a167879bda6
+
+	/// Calcula la cantidad de registros con valores numéricos no vacíos en [Garantia] de la tabla t_movilizaciondetalladadiaria. El resultado responde a los filtros aplicados en el reporte.
+	measure 'Cantidad Garantias' =
+			
+			COUNT(
+			    t_movilizaciondetalladadiaria[Garantia]
+			)
+		formatString: 0
+		displayFolder: Medidas de Movilización Diaria
+		lineageTag: dd2baec1-c9c5-4bbb-8d94-7dabb96041a7
+
+	/// Calcula la cantidad de beneficiarios únicos mediante el conteo distinto de [Cliente] de la tabla t_movilizaciondetalladadiaria, excluyendo los valores en blanco. El resultado responde a los filtros aplicados en el reporte.
+	measure 'Cantidad Beneficiarios' =
+			
+			CALCULATE(
+			    DISTINCTCOUNT(t_movilizaciondetalladadiaria[Cliente]),
+			    t_movilizaciondetalladadiaria[Cliente] <> BLANK()
+			)
+		formatString: 0
+		displayFolder: Medidas de Movilización Diaria
+		lineageTag: b27bb2ef-066b-417e-849f-2b5500e64070
+
+	/// Calcula la suma de [VALOR_MOVILIZACION] de la tabla t_movilizaciondetalladadiaria, considerando únicamente los registros correspondientes a la fecha máxima disponible en el contexto de evaluación. El resultado responde a los filtros aplicados en el reporte.
+	measure 'Base cartera' =
+			
+			CALCULATE (
+			    SUM ( t_movilizaciondetalladadiaria[VALOR_MOVILIZACION] ),
+			    t_movilizaciondetalladadiaria[Fecha] = MAX ( t_movilizaciondetalladadiaria[Fecha] )
+			)
+		formatString: 0
+		displayFolder: Filtros Aplicados
+		lineageTag: df224a7c-6740-4434-9d76-daacdf344b47
+
+	/// Genera un resumen dinámico de la composición de la cartera, calculando la participación de Pymes y Micro, la distribución por moneda (COP y USD) y el porcentaje correspondiente a operaciones de largo plazo, utilizando la medida [Base cartera]. Los resultados se presentan en formato porcentual y responden a los filtros aplicados en el reporte.
+	measure 'Lectura rápida' =
+			
+			VAR Total = [Base cartera]
+			VAR PymesMicro =
+			    CALCULATE (
+			        [Base cartera],
+			        t_movilizaciondetalladadiaria[Tamaño] IN { "Pymes", "Micro" }
+			    )
+			VAR COP =
+			    CALCULATE (
+			        [Base cartera],
+			        t_movilizaciondetalladadiaria[Moneda] = "COP"
+			    )
+			VAR USD =
+			    CALCULATE (
+			        [Base cartera],
+			        t_movilizaciondetalladadiaria[Moneda] = "USD"
+			    )
+			VAR Largo =
+			    CALCULATE (
+			        [Base cartera],
+			        t_movilizaciondetalladadiaria[Plazo] = "Largo"
+			    )
+			VAR Salto = UNICHAR ( 10 ) & UNICHAR ( 10 )
+			RETURN
+			    "Pymes y Micro suman "
+			        & FORMAT ( DIVIDE ( PymesMicro, Total ), "0.00 %", "es-CO" )
+			        & " de la cartera."
+			        & Salto
+			        & "El " & FORMAT ( DIVIDE ( COP, Total ), "0.00 %", "es-CO" )
+			        & " está en pesos (COP) y el "
+			        & FORMAT ( DIVIDE ( USD, Total ), "0.00 %", "es-CO" )
+			        & " en dólares."
+			        & Salto
+			        & "El " & FORMAT ( DIVIDE ( Largo, Total ), "0.00 %", "es-CO" )
+			        & " es de largo plazo."
+		displayFolder: Textos dinámicos
+		lineageTag: e765da23-824d-4003-a6d8-5d5f31587812
+
+	/// Identifica los filtros aplicados en el reporte y muestra los valores seleccionados para cada campo. Cuando existen más de dos valores seleccionados, presenta la cantidad de selecciones realizadas. Si no hay filtros activos, muestra el mensaje "Sin filtros: todos los datos".
+	measure 'Filtros aplicados' =
+			
+			VAR Tabla =
+			    UNION (
+			        ROW ( "Orden", 1, "Texto",
+			            IF ( ISFILTERED ( Calendario[Mes] ),
+			                "Mes: " & IF ( COUNTROWS ( VALUES ( Calendario[Mes] ) ) > 2,
+			                    COUNTROWS ( VALUES ( Calendario[Mes] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( Calendario[Mes] ), Calendario[Mes], ", " ) ) ) ),
+			        ROW ( "Orden", 2, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Fondo_Regional] ),
+			                "Fondo regional: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Fondo_Regional] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Fondo_Regional] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Fondo_Regional] ), t_movilizaciondetalladadiaria[Fondo_Regional], ", " ) ) ) ),
+			        ROW ( "Orden", 3, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[nombredptogtia] ),
+			                "Departamento: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[nombredptogtia] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[nombredptogtia] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[nombredptogtia] ), t_movilizaciondetalladadiaria[nombredptogtia], ", " ) ) ) ),
+			        ROW ( "Orden", 4, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[municipiogtia] ),
+			                "Municipio: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[municipiogtia] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[municipiogtia] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[municipiogtia] ), t_movilizaciondetalladadiaria[municipiogtia], ", " ) ) ) ),
+			        ROW ( "Orden", 5, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[AGRUPACION] ),
+			                "Zona - AT: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[AGRUPACION] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[AGRUPACION] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[AGRUPACION] ), t_movilizaciondetalladadiaria[AGRUPACION], ", " ) ) ) ),
+			        ROW ( "Orden", 6, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Sucursal] ),
+			                "Sucursal: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Sucursal] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Sucursal] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Sucursal] ), t_movilizaciondetalladadiaria[Sucursal], ", " ) ) ) ),
+			        ROW ( "Orden", 7, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Nombresucursal] ),
+			                "Nombre sucursal: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Nombresucursal] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Nombresucursal] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Nombresucursal] ), t_movilizaciondetalladadiaria[Nombresucursal], ", " ) ) ) ),
+			        ROW ( "Orden", 8, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[nombre_intermediario] ),
+			                "Intermediario: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[nombre_intermediario] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[nombre_intermediario] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[nombre_intermediario] ), t_movilizaciondetalladadiaria[nombre_intermediario], ", " ) ) ) ),
+			        ROW ( "Orden", 9, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Tipo_intermediario] ),
+			                "Tipo intermediario: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Tipo_intermediario] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Tipo_intermediario] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Tipo_intermediario] ), t_movilizaciondetalladadiaria[Tipo_intermediario], ", " ) ) ) ),
+			        ROW ( "Orden", 10, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Tipo_cartera] ),
+			                "Tipo cartera: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Tipo_cartera] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Tipo_cartera] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Tipo_cartera] ), t_movilizaciondetalladadiaria[Tipo_cartera], ", " ) ) ) ),
+			        ROW ( "Orden", 11, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Producto] ),
+			                "Producto: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Producto] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Producto] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Producto] ), t_movilizaciondetalladadiaria[Producto], ", " ) ) ) ),
+			        ROW ( "Orden", 12, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[sector] ),
+			                "Sector: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[sector] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[sector] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[sector] ), t_movilizaciondetalladadiaria[sector], ", " ) ) ) ),
+			        ROW ( "Orden", 13, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[programa] ),
+			                "Programa: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[programa] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[programa] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[programa] ), t_movilizaciondetalladadiaria[programa], ", " ) ) ) ),
+			        ROW ( "Orden", 14, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Linea] ),
+			                "Línea: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Linea] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Linea] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Linea] ), t_movilizaciondetalladadiaria[Linea], ", " ) ) ) ),
+			        ROW ( "Orden", 15, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Tamaño] ),
+			                "Tamaño: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Tamaño] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Tamaño] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Tamaño] ), t_movilizaciondetalladadiaria[Tamaño], ", " ) ) ) ),
+			        ROW ( "Orden", 16, "Texto",
+			            IF ( ISFILTERED ( t_movilizaciondetalladadiaria[Plazo] ),
+			                "Plazo: " & IF ( COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Plazo] ) ) > 2,
+			                    COUNTROWS ( VALUES ( t_movilizaciondetalladadiaria[Plazo] ) ) & " seleccionados",
+			                    CONCATENATEX ( VALUES ( t_movilizaciondetalladadiaria[Plazo] ), t_movilizaciondetalladadiaria[Plazo], ", " ) ) ) )
+			    )
+			VAR Lista =
+			    CONCATENATEX (
+			        FILTER ( Tabla, NOT ISBLANK ( [Texto] ) ),
+			        [Texto],
+			        "  ·  ",
+			        [Orden], ASC
+			    )
+			RETURN
+			    IF ( Lista = "", "Sin filtros: todos los datos", Lista )
+		displayFolder: Filtros Aplicados
+		lineageTag: cc57fe87-2d6b-406b-a2c0-d79af8ae8698
+
+	/// Calcula el porcentaje de participación de la movilización como la división entre [Valor Movilizacion] y el total de movilización obtenido mediante ALLSELECTED(). El resultado representa la proporción de cada valor respecto al total seleccionado y responde a los filtros aplicados en el reporte.
+	measure '% Participacion Movilizacion' =
+			
+			DIVIDE(
+			    [Valor Movilización],
+			    CALCULATE(
+			        [Valor Movilización],
+			        ALLSELECTED()
+			    )
+			)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		displayFolder: Medidas de Movilización Diaria
+		lineageTag: 341e676c-5f26-47af-bd50-26ae8d5b958c
+
+	/// Último día con datos en todo el tablero. No cambia con los filtros. Sirve para saber si un mes está completo.
+	measure 'Fecha corte datos' =
+			
+			CALCULATE ( MAX ( Calendario[Date] ), REMOVEFILTERS ( Calendario ) )
+		formatString: Short Date
+		displayFolder: Comportamiento Mensual
+		lineageTag: 99d7c04f-12b2-4953-ad91-2a4f59a11dbe
+
+	/// Último día del mes completo más reciente entre los meses elegidos. Un mes está completo cuando los datos llegan hasta su último día.
+	measure 'Fin ultimo mes completo' =
+			
+			VAR _corte = [Fecha corte datos]
+			RETURN
+			    MAXX (
+			        FILTER ( VALUES ( Calendario[Date] ), EOMONTH ( Calendario[Date], 0 ) <= _corte ),
+			        EOMONTH ( Calendario[Date], 0 )
+			    )
+		formatString: Short Date
+		displayFolder: Comportamiento Mensual
+		lineageTag: 4e2e4300-bc77-4cb5-a458-cbdac0648c07
+
+	/// Cambio porcentual del valor movilizado frente al mes anterior, como texto. Muestra «parcial» si el mes está en curso y «—» si no hay mes anterior o es el total.
+	measure 'Cambio mensual valor' =
+			
+			VAR _corte = [Fecha corte datos]
+			VAR _fin = EOMONTH ( MAX ( Calendario[Date] ), 0 )
+			VAR _actual = [Valor Movilización]
+			VAR _anterior =
+			    CALCULATE (
+			        [Valor Movilización],
+			        REMOVEFILTERS ( Calendario ),
+			        Calendario[Date] > EOMONTH ( _fin, -2 ) && Calendario[Date] <= EOMONTH ( _fin, -1 )
+			    )
+			VAR _cambio = DIVIDE ( _actual - _anterior, _anterior )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( _actual ), BLANK (),
+			        NOT ISINSCOPE ( Calendario[Mes] ), "—",
+			        _fin > _corte, "parcial",
+			        ISBLANK ( _cambio ), "—",
+			        ROUND ( _cambio, 3 ) = 0, "= 0,0 %",
+			        IF ( _cambio >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _cambio ) * 100, "0.0", "es-CO" ) & " %"
+			    )
+		displayFolder: Comportamiento Mensual
+		lineageTag: 5cf6615d-aef1-4d14-a5ad-fe5494068d09
+
+	/// Color del texto del cambio mensual: verde si sube, rojo si baja, gris en los demás casos.
+	measure 'Color cambio mensual' =
+			
+			VAR _signo = LEFT ( [Cambio mensual valor], 1 )
+			RETURN
+			    SWITCH ( _signo, "▲", "#197C4C", "▼", "#C62828", "#3E4E63" )
+		displayFolder: Comportamiento Mensual
+		lineageTag: 1dfb5b1a-1bbc-4f7a-aaee-16969eddf70b
+
+	/// Color de cada barra: azul oscuro para el último mes completo, azul claro para el mes parcial y azul medio para los demás.
+	measure 'Color barra mes' =
+			
+			VAR _fin = EOMONTH ( MAX ( Calendario[Date] ), 0 )
+			VAR _destacado = CALCULATE ( [Fin ultimo mes completo], ALLSELECTED ( Calendario ) )
+			RETURN
+			    SWITCH ( TRUE (), _fin > [Fecha corte datos], "#B9CCE0", _fin = _destacado, "#194578", "#4E79A7" )
+		displayFolder: Comportamiento Mensual
+		lineageTag: 1a9b847f-731c-44b3-a0cf-fed0909ff032
+
+	/// Fondo de la columna del último mes completo en la tabla.
+	measure 'Fondo mes destacado' =
+			
+			VAR _fin = EOMONTH ( MAX ( Calendario[Date] ), 0 )
+			VAR _destacado = CALCULATE ( [Fin ultimo mes completo], ALLSELECTED ( Calendario ) )
+			RETURN
+			    IF ( ISINSCOPE ( Calendario[Mes] ) && _fin = _destacado, "#DAE1E9", "#FFFFFF" )
+		displayFolder: Comportamiento Mensual
+		lineageTag: 629d46bf-20f4-4f52-aa93-70777f725022
+
+	/// Escribe «parcial» en la barra del mes en curso.
+	measure 'Nota mes parcial' =
+			
+			IF ( EOMONTH ( MAX ( Calendario[Date] ), 0 ) > [Fecha corte datos], "parcial" )
+		displayFolder: Comportamiento Mensual
+		lineageTag: 5adeb3c6-967e-497d-a1e8-b9f354200e34
+
+	/// Tres tarjetas en HTML: valor, garantías y beneficiarios del último mes completo, frente al mes anterior. Los textos se cambian en las filas de _tarjetas.
+	measure 'HTML Tarjetas mensual' =
+			
+			VAR _fin = [Fin ultimo mes completo]
+			VAR _finAnt = EOMONTH ( _fin, -1 )
+			VAR _iniAnt = EOMONTH ( _fin, -2 ) + 1
+			VAR _mes = SWITCH ( MONTH ( _fin ), 1, "enero", 2, "febrero", 3, "marzo", 4, "abril", 5, "mayo", 6, "junio", 7, "julio", 8, "agosto", 9, "septiembre", 10, "octubre", 11, "noviembre", 12, "diciembre" ) & " de " & YEAR ( _fin )
+			VAR _mesTitulo = UPPER ( LEFT ( _mes, 1 ) ) & MID ( _mes, 2, 40 )
+			VAR _mesAnt = SWITCH ( MONTH ( _finAnt ), 1, "enero", 2, "febrero", 3, "marzo", 4, "abril", 5, "mayo", 6, "junio", 7, "julio", 8, "agosto", 9, "septiembre", 10, "octubre", 11, "noviembre", 12, "diciembre" )
+			VAR _v = CALCULATE ( [Movilizacion], REMOVEFILTERS ( Calendario ), Calendario[Date] > _finAnt && Calendario[Date] <= _fin )
+			VAR _vAnt = CALCULATE ( [Movilizacion], REMOVEFILTERS ( Calendario ), Calendario[Date] >= _iniAnt && Calendario[Date] <= _finAnt )
+			VAR _g = CALCULATE ( [Cantidad Garantias], REMOVEFILTERS ( Calendario ), Calendario[Date] > _finAnt && Calendario[Date] <= _fin )
+			VAR _gAnt = CALCULATE ( [Cantidad Garantias], REMOVEFILTERS ( Calendario ), Calendario[Date] >= _iniAnt && Calendario[Date] <= _finAnt )
+			VAR _b = CALCULATE ( [Cantidad Beneficiarios], REMOVEFILTERS ( Calendario ), Calendario[Date] > _finAnt && Calendario[Date] <= _fin )
+			VAR _bAnt = CALCULATE ( [Cantidad Beneficiarios], REMOVEFILTERS ( Calendario ), Calendario[Date] >= _iniAnt && Calendario[Date] <= _finAnt )
+			VAR _tarjetas =
+			    UNION (
+			        ROW ( "Orden", 1, "Pregunta", "¿Cuánto dinero se movilizó?", "Simbolo", "$ ", "Unidad", "millones de pesos", "Actual", _v, "Anterior", _vAnt ),
+			        ROW ( "Orden", 2, "Pregunta", "¿Cuántas garantías hubo?", "Simbolo", "", "Unidad", "garantías", "Actual", _g, "Anterior", _gAnt ),
+			        ROW ( "Orden", 3, "Pregunta", "¿A cuántos beneficiarios llegó?", "Simbolo", "", "Unidad", "beneficiarios únicos", "Actual", _b, "Anterior", _bAnt )
+			    )
+			VAR _html =
+			    CONCATENATEX (
+			        _tarjetas,
+			        VAR _c = DIVIDE ( [Actual] - [Anterior], [Anterior] )
+			        RETURN
+			            "<div class='k'><div class='q'>" & [Pregunta] & "</div><div class='m'>" & _mesTitulo & "</div><div class='v'>"
+			                & [Simbolo] & FORMAT ( [Actual] + 0, "#,0", "es-CO" ) & " <span>" & [Unidad] & "</span></div><div class='d'>"
+			                & IF (
+			                    ISBLANK ( _c ),
+			                    "<b class='s'>Sin mes anterior para comparar</b>",
+			                    IF ( ROUND ( _c, 3 ) = 0, "<b class='s'>= ", IF ( _c > 0, "<b class='u'>▲ ", "<b class='n'>▼ " ) ) & FORMAT ( ABS ( _c ) * 100, "0.0", "es-CO" )
+			                        & " %</b>frente a " & _mesAnt & " (" & FORMAT ( [Anterior], "#,0", "es-CO" ) & ")"
+			                )
+			                & "</div></div>",
+			        "",
+			        [Orden], ASC
+			    )
+			VAR _estilo =
+			    "<style>*{box-sizing:border-box;margin:0}html,body{overflow:hidden}.w{display:flex;gap:1.695vw;padding:0.106vw;font-family:'Segoe UI',Arial,sans-serif;color:#08203B}.k{flex:1;height:11.229vw;background:#fff;border:0.106vw solid #DEE3EB;border-radius:1.059vw;padding:0.847vw 1.483vw;white-space:nowrap;overflow:hidden}.q{font-size:1.43vw;line-height:1.907vw;font-weight:700}.m{font-size:1.271vw;line-height:1.695vw;color:#3E4E63}.v{font-size:2.648vw;line-height:3.39vw;font-weight:700;color:#194578}"
+			    & ".v span{font-size:1.324vw;font-weight:400;color:#3E4E63}.d{font-size:1.271vw;line-height:1.907vw;color:#3E4E63}.d b{border-radius:0.847vw;padding:0.106vw 0.742vw;margin-right:0.424vw}.u{background:#E4F4EA;color:#197C4C}.n{background:#F9EAEA;color:#C62828}.s{background:#EDF0F6;color:#3E4E63}.x{flex:1;height:11.229vw;background:#fff;border:0.106vw solid #DEE3EB;border-radius:1.059vw;padding:3.39vw 2.119vw;font-size:1.483vw;color:#3E4E63}</style>"
+			RETURN
+			    _estilo & "<div class='w'>"
+			        & IF ( ISBLANK ( _fin ), "<div class='x'>El mes elegido todavía está en curso. Elige un mes completo para ver las tarjetas.</div>", _html )
+			        & "</div>"
+		displayFolder: Comportamiento Mensual
+		lineageTag: efdf18a3-c7b4-48ec-a808-794974857213
+
+	column Medidas
+		isHidden
+		formatString: 0
+		lineageTag: f02590a4-4d84-4213-87ac-61de4c97c264
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Medidas]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Medidas = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Medidas", INTEGER,
+				    { {1} }
+				)
+
+	annotation PBI_Id = 82fe7b043a6e42b981a9e6ce6d898962
+

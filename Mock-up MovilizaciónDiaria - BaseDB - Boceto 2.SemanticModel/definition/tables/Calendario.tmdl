@@ -1,0 +1,105 @@
+table Calendario
+	lineageTag: d7af762d-07dd-41bb-8c86-a2df03f243fa
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: General Date
+		lineageTag: 8c84ef44-0707-43a3-a51a-e22b2ba37c81
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		formatString: 0
+		lineageTag: 1231082b-eacc-4583-946d-c650234c30c3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Año]
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesNumero
+		formatString: 0
+		lineageTag: 0f1f753d-39b9-46ca-b215-0c116b76056e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MesNumero]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		lineageTag: 1f0c870e-9b96-4640-bf7f-16cf7b63012f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+		sortByColumn: MesNumero
+
+		annotation SummarizationSetBy = Automatic
+
+	column AñoMes
+		lineageTag: 7adfb4d9-f680-4deb-9e06-69faf4f63876
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AñoMes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre
+		lineageTag: b1b26555-df6a-4593-9c21-66135d841cb8
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Trimestre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dia
+		formatString: 0
+		lineageTag: 58e7fd2c-c131-456c-adc4-e2c88405d028
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Dia]
+
+		annotation SummarizationSetBy = Automatic
+
+	column NombreDia
+		lineageTag: 7775e43b-f2c2-4100-96be-e848d57bb070
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [NombreDia]
+
+		annotation SummarizationSetBy = Automatic
+
+	column AñoMesDia
+		lineageTag: 11125b15-6d27-4c5f-a595-b553eda7887a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AñoMesDia]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendario = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS (
+				    CALENDAR (
+				        MIN ( t_movilizaciondetalladadiaria[SK_TIEMPO] ),
+				        MAX ( t_movilizaciondetalladadiaria[SK_TIEMPO] )
+				    ),
+				    "Año", YEAR ( [Date] ),
+				    "MesNumero", MONTH ( [Date] ),
+				    "Mes",
+				        UPPER(LEFT(FORMAT([Date], "MMMM"), 1))
+				        & MID(FORMAT([Date], "MMMM"), 2, LEN(FORMAT([Date], "MMMM"))),
+				    "Dia", DAY ( [Date] ),
+				    "NombreDia", FORMAT ( [Date], "dddd" ),
+				    "AñoMes", FORMAT ( [Date], "YYYYMM" ),
+				    "AñoMesDia", FORMAT ( [Date], "YYYYMMDD" ),
+				    "Trimestre", "T" & QUARTER ( [Date] )
+				)
+
+	annotation PBI_Id = e846328dc7924cf29a8091f53d614be7
+

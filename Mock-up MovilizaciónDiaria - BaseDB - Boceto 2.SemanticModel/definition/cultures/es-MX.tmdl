@@ -1,0 +1,4554 @@
+cultureInfo es-MX
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "t_movilizaciondetalladadiaria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "t movilizaciondetalladadiaria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "t_movilizaciondetalladadiaria": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "FECHA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "t_movilizaciondetalladadiaria.anio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "ANIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.mese": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "MESES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mese": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.dias": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "DIAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dias": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.anio_me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "ANIO_MES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anio me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ANIO_MES": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.anio_mes_dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "ANIO_MES_DIA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anio mes dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "anio me dia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "ANIO_MES_DIA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.mes_h": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "MES_H"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes h": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me h": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "MES_H": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.sk_tiempo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "SK_TIEMPO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sk tiempo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SK_TIEMPO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "t_movilizaciondetalladadiaria.valor_movilizacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "VALOR_MOVILIZACION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor movilizacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "VALOR_MOVILIZACION": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.garantia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Garantia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "garantia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.fondo_regional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Fondo_Regional"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fondo regional": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Fondo_Regional": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.producto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Producto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "producto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombre_producto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Nombre_producto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre producto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nombre_producto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.sucursal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Sucursal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sucursal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombresucursal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombresucursal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombresucursal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nombre Sucursal": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombredptosucursal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombredptosucursal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombredptosucursal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombremunicipiosucursal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombremunicipiosucursal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombremunicipiosucursal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombredptogtia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombredptogtia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombredptogtia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dpto Gtia": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.textomunicipiogtia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "textomunicipiogtia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "textomunicipiogtia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombredeptocliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombredeptocliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombredeptocliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombremunicipiocliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombremunicipiocliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombremunicipiocliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.interlocutor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "interlocutor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "interlocutor": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombre_intermediario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombre_intermediario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre intermediario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nombre_intermediario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.tipo_intermediario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Tipo_intermediario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo intermediario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tipo_intermediario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.estadogtia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "estadogtia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estadogtia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.textoestado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "textoestado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "textoestado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.sector": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "sector"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sector": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "subdivision": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "division": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "segment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.macrosector": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Macrosector"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "macrosector": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.ciiucliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "ciiucliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ciiucliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.zz_ciiu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "zz_ciiu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zz ciiu": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zz_ciiu": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.zz_ciiu_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "zz_ciiu2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zz ciiu 2": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zz_ciiu2": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.linea": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "linea"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "linea": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.tipo_identificacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Tipo_identificacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo identificacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tipo_identificacion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.nombrecliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "nombrecliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombrecliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.destino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "destino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "destino": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.plazoobligacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "plazoobligacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "plazoobligacion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.periodicidadtasa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "periodicidadtasa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "periodicidadtasa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.moneda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "moneda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "moneda": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.porcentaje_cobertura": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "porcentaje_cobertura"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje cobertura": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "porcentaje_cobertura": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.programa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "programa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "programa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.lineas_unidos_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "lineas_unidos1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lineas unidos 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "linea unido 1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "lineas_unidos1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.vig_sfc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "vig_sfc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vig sfc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "vig_sfc": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.tipo_cartera": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Tipo_cartera"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo cartera": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tipo_cartera": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.tamaño_nuevo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Tamaño_nuevo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tamaño nuevo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tamaño_nuevo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.tamaño": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Tamaño"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tamaño": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.plazo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "Plazo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "plazo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.naranja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "naranja"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "naranja": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.municipiogtia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "municipiogtia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "municipiogtia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Mpio Gtia": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.cuenta_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "CUENTA_CLIENTE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cuenta cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CUENTA_CLIENTE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria.agrupacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "t_movilizaciondetalladadiaria",
+			          "ConceptualProperty": "AGRUPACION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "agrupacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Zonas - AT": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "calendario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "calendario": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "calendario.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.mes_numero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "MesNumero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes numero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me numero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "MesNumero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.año_me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "AñoMes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AñoMes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.nombre_dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "NombreDia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NombreDia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "calendario.año_mes_dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calendario",
+			          "ConceptualProperty": "AñoMesDia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año mes dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "año me dia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "AñoMesDia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_producto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Producto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim producto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Producto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_producto.nombre_producto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Producto",
+			          "ConceptualProperty": "Nombre_producto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre producto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nombre_producto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_producto.producto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Producto",
+			          "ConceptualProperty": "Producto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "producto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.movilizacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Movilizacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "movilizacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Mov": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.valor_movilización": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Valor Movilización"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor movilización": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Valor": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.fecha_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Fecha_Actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Fecha_Actual": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "fecha real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fecha existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fecha tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "medida.garantia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Garantia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "garantia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Cliente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente",
+			          "ConceptualProperty": "cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.tipo_identificacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente",
+			          "ConceptualProperty": "Tipo_identificacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo identificacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tipo_identificacion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.nombrecliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente",
+			          "ConceptualProperty": "nombrecliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombrecliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.cuenta_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente",
+			          "ConceptualProperty": "CUENTA_CLIENTE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cuenta cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CUENTA_CLIENTE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.agrupacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente",
+			          "ConceptualProperty": "AGRUPACION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "agrupacion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.nombredeptocliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente",
+			          "ConceptualProperty": "nombredeptocliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombredeptocliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_cliente.nombremunicipiocliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Cliente",
+			          "ConceptualProperty": "nombremunicipiocliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombremunicipiocliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cantidad_garantias": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Cantidad Garantias"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cantidad garantias": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Garantias": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cantidad_beneficiarios": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Cantidad Beneficiarios"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cantidad beneficiarios": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Beneficiarios": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.base_cartera": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Base cartera"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "base cartera": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.lectura_rápida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Lectura rápida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lectura rápida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.filtros_aplicados": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Filtros aplicados"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "filtros aplicados": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.participacion_movilizacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% Participacion Movilizacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% participacion movilizacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage participacion movilizacion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct participacion movilizacion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "t_movilizaciondetalladadiaria_has_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_t_movilizaciondetalladadiarias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_dim_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_dim_clientes"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_t_movilizaciondetalladadiarias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_dim_producto": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "dim_producto": {
+			          "Target": {
+			            "Entity": "dim_producto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "dim_producto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_dim_productos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_producto"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_productos_have_t_movilizaciondetalladadiarias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_participacion_movilizacion": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.participacion_movilizacion": {
+			          "Target": {
+			            "Entity": "medida.participacion_movilizacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.participacion_movilizacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have__participacion_movilizacion"
+			        }
+			      ]
+			    },
+			    "medida_has_filtros_aplicados": {
+			      "Binding": {
+			        "ConceptualEntity": "Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.filtros_aplicados": {
+			          "Target": {
+			            "Entity": "medida.filtros_aplicados"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.filtros_aplicados"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_filtros_aplicados"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_lectura_rápida": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.lectura_rápida": {
+			          "Target": {
+			            "Entity": "medida.lectura_rápida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.lectura_rápida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_lectura_rápida"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_base_cartera": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.base_cartera": {
+			          "Target": {
+			            "Entity": "medida.base_cartera"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.base_cartera"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_base_cartera"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_cantidad_beneficiarios": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.cantidad_beneficiarios": {
+			          "Target": {
+			            "Entity": "medida.cantidad_beneficiarios"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.cantidad_beneficiarios"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_cantidad_beneficiarios"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_cantidad_garantias": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.cantidad_garantias": {
+			          "Target": {
+			            "Entity": "medida.cantidad_garantias"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.cantidad_garantias"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_cantidad_garantias"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_nombremunicipiocliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Cliente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.nombremunicipiocliente": {
+			          "Target": {
+			            "Entity": "dim_cliente.nombremunicipiocliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.nombremunicipiocliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_nombremunicipioclientes"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_nombredeptocliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Cliente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.nombredeptocliente": {
+			          "Target": {
+			            "Entity": "dim_cliente.nombredeptocliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.nombredeptocliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_nombredeptoclientes"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_agrupacion": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Cliente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.agrupacion": {
+			          "Target": {
+			            "Entity": "dim_cliente.agrupacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.agrupacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_agrupacions"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_cuenta_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Cliente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.cuenta_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente.cuenta_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.cuenta_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_cuenta_clientes"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_nombrecliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Cliente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.nombrecliente": {
+			          "Target": {
+			            "Entity": "dim_cliente.nombrecliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.nombrecliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_nombreclientes"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_tipo_identificacion": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Cliente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.tipo_identificacion": {
+			          "Target": {
+			            "Entity": "dim_cliente.tipo_identificacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.tipo_identificacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_tipo_identificacions"
+			        }
+			      ]
+			    },
+			    "dim_cliente_has_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Cliente"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente"
+			          }
+			        },
+			        "dim_cliente.cliente": {
+			          "Target": {
+			            "Entity": "dim_cliente.cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_cliente"
+			            },
+			            "Object": {
+			              "Role": "dim_cliente.cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clientes_have_clientes"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_garantia": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.garantia": {
+			          "Target": {
+			            "Entity": "medida.garantia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.garantia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_garantia"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_fecha_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.fecha_actual": {
+			          "Target": {
+			            "Entity": "medida.fecha_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.fecha_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_fecha_actual"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_valor_movilización": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.valor_movilización": {
+			          "Target": {
+			            "Entity": "medida.valor_movilización"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.valor_movilización"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_valor_movilización"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_medida_movilizacion": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "medida.movilizacion": {
+			          "Target": {
+			            "Entity": "medida.movilizacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "medida.movilizacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_movilizacion"
+			        }
+			      ]
+			    },
+			    "dim_producto_has_producto": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Producto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_producto": {
+			          "Target": {
+			            "Entity": "dim_producto"
+			          }
+			        },
+			        "dim_producto.producto": {
+			          "Target": {
+			            "Entity": "dim_producto.producto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_producto"
+			            },
+			            "Object": {
+			              "Role": "dim_producto.producto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_productos_have_productos"
+			        }
+			      ]
+			    },
+			    "dim_producto_has_nombre_producto": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Producto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_producto": {
+			          "Target": {
+			            "Entity": "dim_producto"
+			          }
+			        },
+			        "dim_producto.nombre_producto": {
+			          "Target": {
+			            "Entity": "dim_producto.nombre_producto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_producto"
+			            },
+			            "Object": {
+			              "Role": "dim_producto.nombre_producto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_productos_have_nombre_productos"
+			        }
+			      ]
+			    },
+			    "calendario_has_año_mes_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.año_mes_dia": {
+			          "Target": {
+			            "Entity": "calendario.año_mes_dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.año_mes_dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_año_mes_dias"
+			        }
+			      ]
+			    },
+			    "calendario_has_nombre_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.nombre_dia": {
+			          "Target": {
+			            "Entity": "calendario.nombre_dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.nombre_dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_nombre_dias"
+			        }
+			      ]
+			    },
+			    "calendario_has_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.dia": {
+			          "Target": {
+			            "Entity": "calendario.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_dias"
+			        }
+			      ]
+			    },
+			    "calendario_has_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.trimestre": {
+			          "Target": {
+			            "Entity": "calendario.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_trimestres"
+			        }
+			      ]
+			    },
+			    "calendario_has_año_me": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.año_me": {
+			          "Target": {
+			            "Entity": "calendario.año_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.año_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_año_me"
+			        }
+			      ]
+			    },
+			    "calendario_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.me": {
+			          "Target": {
+			            "Entity": "calendario.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_me"
+			        }
+			      ]
+			    },
+			    "calendario_has_mes_numero": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.mes_numero": {
+			          "Target": {
+			            "Entity": "calendario.mes_numero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.mes_numero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_mes_numeros"
+			        }
+			      ]
+			    },
+			    "calendario_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.año": {
+			          "Target": {
+			            "Entity": "calendario.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_años"
+			        }
+			      ]
+			    },
+			    "calendario_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario": {
+			          "Target": {
+			            "Entity": "calendario"
+			          }
+			        },
+			        "calendario.date": {
+			          "Target": {
+			            "Entity": "calendario.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario"
+			            },
+			            "Object": {
+			              "Role": "calendario.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendarios_have_dates"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_agrupacion": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.agrupacion": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.agrupacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.agrupacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_agrupacions"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_cuenta_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.cuenta_cliente": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.cuenta_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.cuenta_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_cuenta_clientes"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_municipiogtia": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.municipiogtia": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.municipiogtia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.municipiogtia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_municipiogtias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_naranja": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.naranja": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.naranja"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.naranja"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_naranjas"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_plazo": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.plazo": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.plazo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.plazo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_plazos"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_tamaño": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.tamaño": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.tamaño"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.tamaño"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_tamaños"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_tamaño_nuevo": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.tamaño_nuevo": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.tamaño_nuevo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.tamaño_nuevo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_tamaño_nuevo"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_tipo_cartera": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.tipo_cartera": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.tipo_cartera"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.tipo_cartera"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_tipo_carteras"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_vig_sfc": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.vig_sfc": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.vig_sfc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.vig_sfc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_vig_sfcs"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_lineas_unidos_1": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.lineas_unidos_1": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.lineas_unidos_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.lineas_unidos_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_lineas_unidos_1"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_programa": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.programa": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.programa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.programa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_programas"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_porcentaje_cobertura": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.porcentaje_cobertura": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.porcentaje_cobertura"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.porcentaje_cobertura"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_porcentaje_coberturas"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_moneda": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.moneda": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.moneda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.moneda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_monedas"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_periodicidadtasa": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.periodicidadtasa": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.periodicidadtasa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.periodicidadtasa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_periodicidadtasas"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_plazoobligacion": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.plazoobligacion": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.plazoobligacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.plazoobligacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_plazoobligacions"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_destino": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.destino": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.destino"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.destino"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_destinos"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombrecliente": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombrecliente": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombrecliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombrecliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombreclientes"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_tipo_identificacion": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.tipo_identificacion": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.tipo_identificacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.tipo_identificacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_tipo_identificacions"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_linea": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.linea": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.linea"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.linea"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_linea"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_zz_ciiu_2": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.zz_ciiu_2": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.zz_ciiu_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.zz_ciiu_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_zz_ciiu_2"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_zz_ciiu": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.zz_ciiu": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.zz_ciiu"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.zz_ciiu"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_zz_ciius"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_ciiucliente": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.ciiucliente": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.ciiucliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.ciiucliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_ciiuclientes"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_macrosector": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.macrosector": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.macrosector"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.macrosector"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_macrosectors"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_sector": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.sector": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.sector"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.sector"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_sectors"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_textoestado": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.textoestado": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.textoestado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.textoestado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_textoestados"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_estadogtia": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.estadogtia": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.estadogtia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.estadogtia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_estadogtias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_tipo_intermediario": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.tipo_intermediario": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.tipo_intermediario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.tipo_intermediario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_tipo_intermediarios"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombre_intermediario": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombre_intermediario": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombre_intermediario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombre_intermediario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombre_intermediarios"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_interlocutor": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.interlocutor": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.interlocutor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.interlocutor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_interlocutors"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombremunicipiocliente": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombremunicipiocliente": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombremunicipiocliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombremunicipiocliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombremunicipioclientes"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombredeptocliente": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombredeptocliente": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombredeptocliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombredeptocliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombredeptoclientes"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_textomunicipiogtia": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.textomunicipiogtia": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.textomunicipiogtia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.textomunicipiogtia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_textomunicipiogtias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombredptogtia": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombredptogtia": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombredptogtia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombredptogtia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombredptogtias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombremunicipiosucursal": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombremunicipiosucursal": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombremunicipiosucursal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombremunicipiosucursal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombremunicipiosucursals"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombredptosucursal": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombredptosucursal": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombredptosucursal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombredptosucursal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombredptosucursals"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombresucursal": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombresucursal": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombresucursal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombresucursal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombresucursals"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_sucursal": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.sucursal": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.sucursal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.sucursal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_sucursals"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_nombre_producto": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.nombre_producto": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.nombre_producto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.nombre_producto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_nombre_productos"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_fondo_regional": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.fondo_regional": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.fondo_regional"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.fondo_regional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_fondo_regionals"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_garantia": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.garantia": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.garantia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.garantia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_garantias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_valor_movilizacion": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.valor_movilizacion": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.valor_movilizacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.valor_movilizacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_valor_movilizacions"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_sk_tiempo": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.sk_tiempo": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.sk_tiempo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.sk_tiempo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_sk_tiempos"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_mes_h": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.mes_h": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.mes_h"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.mes_h"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_mes_h"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_anio_mes_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.anio_mes_dia": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.anio_mes_dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.anio_mes_dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_anio_mes_dias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_anio_me": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.anio_me": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.anio_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.anio_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_anio_me"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_dias": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.dias": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.dias"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.dias"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_dias"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_mese": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.mese": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.mese"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.mese"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_meses"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_anio": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.anio": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.anio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.anio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_anios"
+			        }
+			      ]
+			    },
+			    "t_movilizaciondetalladadiaria_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "t_movilizaciondetalladadiaria"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "t_movilizaciondetalladadiaria": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria"
+			          }
+			        },
+			        "t_movilizaciondetalladadiaria.fecha": {
+			          "Target": {
+			            "Entity": "t_movilizaciondetalladadiaria.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "t_movilizaciondetalladadiaria"
+			            },
+			            "Object": {
+			              "Role": "t_movilizaciondetalladadiaria.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "t_movilizaciondetalladadiarias_have_fechas"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

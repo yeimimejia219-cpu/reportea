@@ -1,0 +1,23 @@
+model Model
+	culture: es-MX
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CO
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["t_movilizaciondetalladadiaria"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table t_movilizaciondetalladadiaria
+ref table Calendario
+ref table Dim_Producto
+ref table Medidas
+ref table Dim_Cliente
+
+ref cultureInfo es-MX
+

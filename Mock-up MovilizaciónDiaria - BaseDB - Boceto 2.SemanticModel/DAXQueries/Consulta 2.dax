@@ -1,0 +1,4 @@
+EVALUATE
+	ROW(
+	"Lectura_rápida", 'Medidas'[Lectura rápida]
+)

@@ -1,0 +1,379 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "8f2fb113a906258a299b",
+  "position": {
+    "x": 672,
+    "y": 192.00000000000003,
+    "z": 8000,
+    "height": 256,
+    "width": 416,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "t_movilizaciondetalladadiaria"
+                    }
+                  },
+                  "Property": "Sucursal"
+                }
+              },
+              "queryRef": "t_movilizaciondetalladadiaria.Sucursal",
+              "nativeQueryRef": "Sucursal"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Movilizacion"
+                }
+              },
+              "queryRef": "Medidas.Movilizacion",
+              "nativeQueryRef": "Mov",
+              "displayName": "Mov"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Valor Movilización"
+                }
+              },
+              "queryRef": "Medidas.Valor Movilización",
+              "nativeQueryRef": "Valor",
+              "displayName": "Valor"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Cantidad Beneficiarios"
+                }
+              },
+              "queryRef": "Medidas.Cantidad Beneficiarios",
+              "nativeQueryRef": "Beneficiarios",
+              "displayName": "Beneficiarios"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Cantidad Garantias"
+                }
+              },
+              "queryRef": "Medidas.Cantidad Garantias",
+              "nativeQueryRef": "Garantias",
+              "displayName": "Garantias"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "t_movilizaciondetalladadiaria"
+                  }
+                },
+                "Property": "Sucursal"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"$schema\": \"https://vega.github.io/schema/vega/v5.json\",\n  \"autosize\": \"fit\",\n  \"padding\": 5,\n  \"config\": {\n  \"locale\": {\n    \"number\": {\n      \"decimal\": \",\",\n      \"thousands\": \".\",\n      \"grouping\": [3],\n      \"currency\": [\"$ \", \"\"]\n    }\n  }\n},\n  \"data\": [\n    { \"name\": \"dataset\" },\n    {\n      \"name\": \"hojas\",\n      \"source\": \"dataset\",\n      \"transform\": [\n        { \"type\": \"filter\", \"expr\": \"datum.Mov > 0\" },\n        { \"type\": \"formula\", \"as\": \"id\", \"expr\": \"datum.Sucursal\" },\n        { \"type\": \"formula\", \"as\": \"parent\", \"expr\": \"''raiz''\" }\n      ]\n    },\n    {\n      \"name\": \"raiz\",\n      \"values\": [{ \"id\": \"raiz\", \"parent\": null, \"Mov\": 0 }]\n    },\n    {\n      \"name\": \"arbol\",\n      \"source\": [\"raiz\", \"hojas\"],\n      \"transform\": [\n        { \"type\": \"stratify\", \"key\": \"id\", \"parentKey\": \"parent\" },\n        {\n          \"type\": \"pack\",\n          \"field\": \"Mov\",\n          \"padding\": 1,\n          \"size\": [{ \"signal\": \"width\" }, { \"signal\": \"height\" }]\n        }\n      ]\n    },\n    {\n      \"name\": \"nodos\",\n      \"source\": \"arbol\",\n      \"transform\": [{ \"type\": \"filter\", \"expr\": \"datum.id !== ''raiz''\" }]\n    }\n  ],\n  \"scales\": [\n    {\n      \"name\": \"color\",\n      \"type\": \"sqrt\",\n      \"domain\": { \"data\": \"hojas\", \"field\": \"Mov\" },\n      \"range\": [\"#B7E4D4\", \"#2B5A86\"]\n    }\n  ],\n\n  \"marks\": [\n    {\n      \"type\": \"symbol\",\n      \"from\": { \"data\": \"nodos\" },\n      \"encode\": {\n        \"enter\": {\n          \"shape\": { \"value\": \"circle\" },\n          \"stroke\": { \"value\": \"#ffffff\" },\n          \"strokeWidth\": { \"value\": 0.5 }\n        },\n        \"update\": {\n          \"x\": { \"field\": \"x\" },\n          \"y\": { \"field\": \"y\" },\n          \"size\": { \"signal\": \"4 * datum.r * datum.r\" },\n          \"fill\": { \"scale\": \"color\", \"field\": \"Mov\" },\n         \"tooltip\": {\n  \"signal\": \"{''Sucursal'': datum.Sucursal, ''Movilización'': format(datum.Mov, ''$,.0f''), ''Valor Movilización'': format(datum.Valor, ''$,.0f''), ''Cantidad Beneficiarios'': format(datum.Beneficiarios, '',.0f''), ''Cantidad Garantías'': format(datum.Garantias, '',.0f'')}\"\n}\n        }\n      }\n    },\n    {\n      \"type\": \"text\",\n      \"from\": { \"data\": \"nodos\" },\n      \"encode\": {\n        \"update\": {\n          \"x\": { \"field\": \"x\" },\n          \"y\": { \"field\": \"y\" },\n          \"text\": { \"signal\": \"datum.r > 22 ? datum.Sucursal : ''''\" },\n          \"align\": { \"value\": \"center\" },\n          \"baseline\": { \"value\": \"middle\" },\n          \"fill\": { \"value\": \"#ffffff\" },\n          \"fontSize\": { \"value\": 10 },\n          \"tooltip\": { \"value\": null }\n        }\n      }\n    }\n  ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"autosize\": {\n    \"contains\": \"padding\",\n    \"type\": \"fit\"\n  }\n}'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenuSelector": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "50D"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'simple'"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "224D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "382D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "editor": [
+        {
+          "properties": {
+            "theme": {
+              "expr": {
+                "Literal": {
+                  "Value": "'light'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollEventThrottle": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
+            },
+            "scrollbarColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "scrollbarWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataLimit": [
+        {
+          "properties": {
+            "override": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableIncrementalDataUpdates": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#4e79a7'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "45D"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "75D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
